@@ -34,7 +34,6 @@
 | 팀 개발 기간 | 2026.04.05–2026.07.20 |
 | 공동 개발 | 인터뷰부터 자서전 원고와 PDF 생성까지의 제품 흐름 |
 | 담당 | FastAPI 백엔드, 비동기 작업, 사건 검색·데이터 처리, 백엔드·프런트엔드 연동, Next.js 기능 구현 |
-| 팀원의 주된 기여 | 프롬프트 설계와 생성 품질 개선 |
 | 개인 포트폴리오 | 데이터 접근 제어, 모듈 구조 정리, 평가 재현 절차, 테스트와 CI |
 | 팀 저장소 | [Meminisse-team/meminisse-repository](https://github.com/Meminisse-team/meminisse-repository) |
 
